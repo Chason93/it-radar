@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:03:29+09:00",
+  "updated_at": "2026-12-21T18:00:28+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -288,8 +288,8 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://smart-infrastructure.devpost.com/",
-      "title": "Smart Infrastructure",
+      "id": "https://future-materials.devpost.com/",
+      "title": "Future Materials",
       "source": "Devpost",
       "kind": "hackathon",
       "grade": "B",
@@ -297,8 +297,8 @@
       "deadline": "2026-12-26",
       "location": "온라인",
       "prize": null,
-      "url": "https://smart-infrastructure.devpost.com/",
-      "first_seen": "2026-12-21T13:02:51+09:00"
+      "url": "https://future-materials.devpost.com/",
+      "first_seen": "2026-12-21T18:00:28+09:00"
     },
     {
       "id": "https://gil-math-modeling.devpost.com/",
