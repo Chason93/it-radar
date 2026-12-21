@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:00:26+09:00",
+  "updated_at": "2026-12-22T06:00:25+09:00",
   "items": [
     {
       "id": "https://checkpoint-x-lineage.devpost.com/",
@@ -652,6 +652,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "title": "HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛 · XHToken/spark-ace-harness",
+      "source": "GitHub",
+      "kind": "bounty",
+      "grade": "C",
+      "participation": "개인 가능",
+      "deadline": null,
+      "location": "온라인",
+      "prize": null,
+      "url": "https://github.com/XHToken/spark-ace-harness/issues/7",
+      "first_seen": "2026-12-22T06:00:25+09:00"
+    },
+    {
       "id": "https://bugcrowd.com/engagements/hostgator-latam-bb",
       "title": "HostGator LATAM Bug Bounty",
       "source": "Bugcrowd",
@@ -899,8 +912,8 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6869",
-      "title": "[Bounty] `available command portable preserves` — answer 2 linked question(s) · Ikalus1988/MisakaNet",
+      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6876",
+      "title": "[Bounty] `actual audit distinguish path` — answer 2 linked question(s) · Ikalus1988/MisakaNet",
       "source": "GitHub",
       "kind": "bounty",
       "grade": "C",
@@ -908,12 +921,12 @@
       "deadline": null,
       "location": "온라인",
       "prize": null,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6869",
-      "first_seen": "2026-12-21T13:02:51+09:00"
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6876",
+      "first_seen": "2026-12-22T06:00:25+09:00"
     },
     {
-      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
-      "title": "[Bounty] `native path supported there` — answer 2 linked question(s) · Ikalus1988/MisakaNet",
+      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6875",
+      "title": "[Bounty] `checks distinguish` — answer 3 linked question(s) · Ikalus1988/MisakaNet",
       "source": "GitHub",
       "kind": "bounty",
       "grade": "C",
@@ -921,21 +934,8 @@
       "deadline": null,
       "location": "온라인",
       "prize": null,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6861",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6868",
-      "title": "[Bounty] `way` — answer 3 linked question(s) · Ikalus1988/MisakaNet",
-      "source": "GitHub",
-      "kind": "bounty",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": null,
-      "location": "온라인",
-      "prize": null,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6868",
-      "first_seen": "2026-12-21T13:02:51+09:00"
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6875",
+      "first_seen": "2026-12-22T06:00:25+09:00"
     },
     {
       "id": "https://bugcrowd.com/engagements/etoro-mbb-og",
