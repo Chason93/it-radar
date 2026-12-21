@@ -31,3 +31,4 @@ footer{padding:28px 0}
  td.t{display:block}td.t:before{display:none}
  .filters{gap:10px}
 }
+.badge{margin:0 0 16px}.badge a{display:inline-block}.badge img{display:block;height:44px;width:auto}
