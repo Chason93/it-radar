@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IT 레이더</title>
+<link rel="stylesheet" href="src/events.css">
+<main>
+<header><span class="tag" style="margin:0">IT RADAR</span><span id="upd" class="upd">갱신 시각 불러오는 중</span></header>
+<section class="intro">
+<div class="tag">IT 행사 탐지기　/　추천 리스트</div>
+<h1>IT 행사·해커톤·바운티 추천</h1>
+<p>탐지기가 6곳에서 하루 4번 모은 행사 중 조건에 맞는 것만 모았습니다. 등급(S·A·B·C)은 출처, 온라인 여부, 주제, 주최, 상금, 참가 형태, 마감까지 남은 날로 매깁니다.</p>
+<div id="note" class="note" hidden></div>
+</section>
+<section class="filters" aria-label="필터와 정렬">
+<div class="grades" id="grades" role="group" aria-label="등급"></div>
+<label class="chk"><input type="checkbox" id="solo"> 개인 가능만</label>
+<label class="chk"><input type="checkbox" id="hidePast" checked> 마감 지난 것 숨기기</label>
+<label>종류 <select id="kind"><option value="">전체</option><option value="hackathon">해커톤</option><option value="event">개발 행사</option><option value="bounty">바운티</option></select></label>
+<label>출처 <select id="src"><option value="">전체</option></select></label>
+<label>정렬 <select id="sort"><option value="deadline">마감 임박순</option><option value="grade">등급순</option></select></label>
+</section>
+<p id="count" class="count" aria-live="polite"></p>
+<table id="list"><thead><tr><th>등급</th><th>행사</th><th>참가</th><th>마감</th><th>장소</th><th>상금</th><th>출처</th></tr></thead><tbody></tbody></table>
+<p id="empty" class="empty" hidden>조건에 맞는 행사가 없습니다.</p>
+<footer><span>IT 레이더</span><span>EVENT WATCH</span></footer>
+</main><script src="src/events.js"></script></html>
