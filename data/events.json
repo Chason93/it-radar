@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:00:20+09:00",
+  "updated_at": "2026-12-23T00:00:15+09:00",
   "items": [
     {
       "id": "https://checkpoint-x-lineage.devpost.com/",
@@ -67,29 +67,16 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://larpathon1.devpost.com/",
-      "title": "Larpathon",
+      "id": "https://neuroai-hackathon.devpost.com/",
+      "title": "NeuroAI Hackathon",
       "source": "Devpost",
       "kind": "hackathon",
       "grade": "A",
       "participation": "개인 가능",
-      "deadline": "2026-12-22",
+      "deadline": "2026-12-27",
       "location": "온라인",
-      "prize": "$ 500",
-      "url": "https://larpathon1.devpost.com/",
-      "first_seen": "2026-12-22T18:00:20+09:00"
-    },
-    {
-      "id": "https://event-us.kr/fastcampus3t/event/142454",
-      "title": "[오픈세미나] Rust가 주목 받는 이유와 AI 비서 서비스의 작동 구조 뜯어보기",
-      "source": "Dev-Event",
-      "kind": "event",
-      "grade": "A",
-      "participation": "개인 가능",
-      "deadline": "2026-12-29",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://event-us.kr/fastcampus3t/event/142454",
+      "prize": "$ 50",
+      "url": "https://neuroai-hackathon.devpost.com/",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -223,19 +210,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://docs.google.com/forms/d/e/1FAIpQLSfOI8Cw_UpfpYdzWZRSeQfstZRW3AmuWvyHjml4ECUJi6J0fg/viewform",
-      "title": "우리테크 12월 웨비나: 크리스마스 선물, 설렘 뒤에 숨겨진 숫자들 (RealPivot2 · RealBoard)",
-      "source": "Dev-Event",
-      "kind": "event",
-      "grade": "B",
-      "participation": "개인 가능",
-      "deadline": "2026-12-22",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOI8Cw_UpfpYdzWZRSeQfstZRW3AmuWvyHjml4ECUJi6J0fg/viewform",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://luma.com/wqsb0ggx",
       "title": "AstraFlow 실습 워크숍: 미니 LLM 게이트웨이 만들기",
       "source": "Dev-Event",
@@ -275,16 +249,16 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "source": "위비티",
-      "kind": "hackathon",
+      "id": "https://event-us.kr/fastcampus3t/event/142454",
+      "title": "[오픈세미나] Rust가 주목 받는 이유와 AI 비서 서비스의 작동 구조 뜯어보기",
+      "source": "Dev-Event",
+      "kind": "event",
       "grade": "B",
-      "participation": "확인 필요",
-      "deadline": "2026-12-31",
-      "location": "확인 필요",
+      "participation": "개인 가능",
+      "deadline": "2026-12-29",
+      "location": "온라인",
       "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "url": "https://event-us.kr/fastcampus3t/event/142454",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -298,6 +272,19 @@
       "location": "온라인",
       "prize": null,
       "url": "https://www.codetree.ai/ko/sheep-sheep-sheep",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2027-01-01",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -333,7 +320,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-08",
+      "deadline": "2027-01-09",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
@@ -372,7 +359,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-24",
+      "deadline": "2027-01-25",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
@@ -496,19 +483,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://www.meetup.com/awskrug/events/317788601/",
-      "title": "AWSKRUG #Security 소모임 - 송년회 & re:Invent 보안 부문 Recap [12월 22일(화)]",
-      "source": "Dev-Event",
-      "kind": "event",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": "2026-12-22",
-      "location": "서울",
-      "prize": null,
-      "url": "https://www.meetup.com/awskrug/events/317788601/",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://luma.com/yellowkr5",
       "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
       "source": "Dev-Event",
@@ -522,19 +496,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "C",
-      "participation": "팀 필수",
-      "deadline": "2026-12-31",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://hack-mas.devfolio.co/",
       "title": "hack-mas",
       "source": "Devfolio",
@@ -545,6 +506,19 @@
       "location": "온라인",
       "prize": null,
       "url": "https://hack-mas.devfolio.co/",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "C",
+      "participation": "팀 필수",
+      "deadline": "2027-01-01",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -871,6 +845,19 @@
       "prize": "$100 - $50,000",
       "url": "https://bugcrowd.com/engagements/zendesk",
       "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6900",
+      "title": "[Bounty] `pdf powershell project way` — answer 2 linked question(s) · Ikalus1988/MisakaNet",
+      "source": "GitHub",
+      "kind": "bounty",
+      "grade": "C",
+      "participation": "개인 가능",
+      "deadline": null,
+      "location": "온라인",
+      "prize": null,
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6900",
+      "first_seen": "2026-12-23T00:00:15+09:00"
     },
     {
       "id": "https://bugcrowd.com/engagements/etoro-mbb-og",
