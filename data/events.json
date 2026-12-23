@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:00:59+09:00",
+  "updated_at": "2026-12-24T06:00:53+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -819,19 +819,6 @@
       "prize": "$100 - $50,000",
       "url": "https://bugcrowd.com/engagements/zendesk",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
-      "title": "[BOUNTY] Suggestion #1384 · SPLURT-Station/S.P.L.U.R.T-tg",
-      "source": "GitHub",
-      "kind": "bounty",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": null,
-      "location": "온라인",
-      "prize": null,
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483",
-      "first_seen": "2026-12-23T12:01:05+09:00"
     },
     {
       "id": "https://bugcrowd.com/engagements/etoro-mbb-og",
