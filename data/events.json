@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:00:36+09:00",
+  "updated_at": "2026-12-25T06:00:32+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -377,6 +377,19 @@
       "prize": null,
       "url": "https://event-us.kr/hacklabrobotics/event/141768",
       "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://susegad-sprint-1.devfolio.co/",
+      "title": "Susegad Sprint 2027",
+      "source": "Devfolio",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2027-05-15",
+      "location": "온라인",
+      "prize": null,
+      "url": "https://susegad-sprint-1.devfolio.co/",
+      "first_seen": "2026-12-23T18:01:03+09:00"
     },
     {
       "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
@@ -819,19 +832,6 @@
       "prize": "$100 - $50,000",
       "url": "https://bugcrowd.com/engagements/zendesk",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485",
-      "title": "[BOUNTY] Suggestion #1406 · SPLURT-Station/S.P.L.U.R.T-tg",
-      "source": "GitHub",
-      "kind": "bounty",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": null,
-      "location": "온라인",
-      "prize": null,
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1485",
-      "first_seen": "2026-12-24T12:00:50+09:00"
     },
     {
       "id": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
