@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:00:25+09:00",
+  "updated_at": "2026-12-25T18:00:19+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -207,19 +207,6 @@
       "location": "온라인",
       "prize": null,
       "url": "https://silsokplus.com/expo?ref=devevent",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://gil-math-modeling.devpost.com/",
-      "title": "Global Mathematical Modeling & Innovation Challenge",
-      "source": "Devpost",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "개인 가능",
-      "deadline": "2026-12-27",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://gil-math-modeling.devpost.com/",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -480,6 +467,19 @@
       "location": "서울",
       "prize": null,
       "url": "https://luma.com/yellowkr5",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://gil-math-modeling.devpost.com/",
+      "title": "Global Mathematical Modeling & Innovation Challenge",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "C",
+      "participation": "개인 가능",
+      "deadline": "2026-12-27",
+      "location": "온라인",
+      "prize": null,
+      "url": "https://gil-math-modeling.devpost.com/",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
