@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:00:19+09:00",
+  "updated_at": "2026-12-26T06:00:17+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -169,19 +169,6 @@
       "prize": null,
       "url": "https://event-us.kr/tangunsoft/event/142438",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://12-days-of-ai.devpost.com/",
-      "title": "12 days of AI",
-      "source": "Devpost",
-      "kind": "hackathon",
-      "grade": "A",
-      "participation": "개인 가능",
-      "deadline": "2027-01-14",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://12-days-of-ai.devpost.com/",
-      "first_seen": "2026-12-26T00:00:19+09:00"
     },
     {
       "id": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
