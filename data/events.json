@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:00:17+09:00",
+  "updated_at": "2026-12-26T12:00:10+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -171,6 +171,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://12-days-of-ai.devpost.com/",
+      "title": "12 days of AI",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "A",
+      "participation": "개인 가능",
+      "deadline": "2027-01-14",
+      "location": "온라인",
+      "prize": null,
+      "url": "https://12-days-of-ai.devpost.com/",
+      "first_seen": "2026-12-26T00:00:19+09:00"
+    },
+    {
       "id": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
       "title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤",
       "source": "Dev-Event",
@@ -210,6 +223,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://civ-advent-mini-ctf-week.devpost.com/",
+      "title": "CiV Advent Mini-CTF Week",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2026-12-26",
+      "location": "온라인",
+      "prize": "$ 10",
+      "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
       "id": "https://event-us.kr/fastcampus3t/event/142454",
       "title": "[오픈세미나] Rust가 주목 받는 이유와 AI 비서 서비스의 작동 구조 뜯어보기",
       "source": "Dev-Event",
@@ -223,6 +249,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2026-12-31",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
       "id": "https://www.codetree.ai/ko/sheep-sheep-sheep",
       "title": "코드트리 양떼 목장 (4주 코테 습관 만들기)",
       "source": "Dev-Event",
@@ -233,19 +272,6 @@
       "location": "온라인",
       "prize": null,
       "url": "https://www.codetree.ai/ko/sheep-sheep-sheep",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "확인 필요",
-      "deadline": "2027-01-01",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -281,7 +307,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-09",
+      "deadline": "2027-01-08",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
@@ -294,7 +320,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "개인 가능",
-      "deadline": "2027-01-12",
+      "deadline": "2027-01-11",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
@@ -333,7 +359,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-25",
+      "deadline": "2027-01-24",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
@@ -444,19 +470,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://civ-advent-mini-ctf-week.devpost.com/",
-      "title": "CiV Advent Mini-CTF Week",
-      "source": "Devpost",
-      "kind": "hackathon",
-      "grade": "C",
-      "participation": "확인 필요",
-      "deadline": "2026-12-26",
-      "location": "온라인",
-      "prize": "$ 10",
-      "url": "https://civ-advent-mini-ctf-week.devpost.com/",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://luma.com/yellowkr5",
       "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
       "source": "Dev-Event",
@@ -483,6 +496,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "C",
+      "participation": "팀 필수",
+      "deadline": "2026-12-31",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
       "id": "https://hack-mas.devfolio.co/",
       "title": "hack-mas",
       "source": "Devfolio",
@@ -493,19 +519,6 @@
       "location": "온라인",
       "prize": null,
       "url": "https://hack-mas.devfolio.co/",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "C",
-      "participation": "팀 필수",
-      "deadline": "2027-01-01",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -832,32 +845,6 @@
       "prize": "$100 - $50,000",
       "url": "https://bugcrowd.com/engagements/zendesk",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
-      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭） · Ikalus1988/MisakaNet",
-      "source": "GitHub",
-      "kind": "bounty",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": null,
-      "location": "온라인",
-      "prize": null,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6971",
-      "first_seen": "2026-12-25T00:00:36+09:00"
-    },
-    {
-      "id": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
-      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放） · Ikalus1988/MisakaNet",
-      "source": "GitHub",
-      "kind": "bounty",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": null,
-      "location": "온라인",
-      "prize": null,
-      "url": "https://github.com/Ikalus1988/MisakaNet/issues/6972",
-      "first_seen": "2026-12-25T00:00:36+09:00"
     },
     {
       "id": "https://bugcrowd.com/engagements/etoro-mbb-og",
