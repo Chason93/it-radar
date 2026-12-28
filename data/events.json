@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:00:34+09:00",
+  "updated_at": "2026-12-29T06:00:26+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -285,6 +285,19 @@
       "location": "온라인",
       "prize": null,
       "url": "https://event-us.kr/fastcampusfde/event/143151",
+      "first_seen": "2026-12-28T18:00:41+09:00"
+    },
+    {
+      "id": "https://constructed-2026.devpost.com/",
+      "title": "ConstructEd 2026",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2026-12-29",
+      "location": "온라인",
+      "prize": "$ 500",
+      "url": "https://constructed-2026.devpost.com/",
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
@@ -702,19 +715,6 @@
       "prize": null,
       "url": "https://event-us.kr/hacklabrobotics/event/141768",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://susegad-sprint-1.devfolio.co/",
-      "title": "Susegad Sprint 2027",
-      "source": "Devfolio",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "확인 필요",
-      "deadline": "2027-05-15",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://susegad-sprint-1.devfolio.co/",
-      "first_seen": "2026-12-23T18:01:03+09:00"
     },
     {
       "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
