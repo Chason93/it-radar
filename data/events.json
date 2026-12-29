@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:00:26+09:00",
+  "updated_at": "2026-12-29T12:00:19+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -117,6 +117,19 @@
       "prize": null,
       "url": "https://bdai.co.kr/lectures/contest/18/",
       "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://ai-in-finance-investing.devpost.com/",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "A",
+      "participation": "개인 가능",
+      "deadline": "2027-01-10",
+      "location": "온라인",
+      "prize": null,
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "first_seen": "2026-12-29T12:00:19+09:00"
     },
     {
       "id": "https://www.meetup.com/awskrug/events/317922387/",
@@ -327,19 +340,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "확인 필요",
-      "deadline": "2027-01-01",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
       "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
       "source": "Dev-Event",
@@ -431,6 +431,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2027-01-08",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
       "id": "https://ticketa.co/event/owv9yeyq",
       "title": "Path.Combine #1: 모각작 워크샵 + 세미나 (그런데 AI를 곁들인)",
       "source": "Dev-Event",
@@ -470,19 +483,6 @@
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
-      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "확인 필요",
-      "deadline": "2027-01-09",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://event-us.kr/swypim/event/143424",
       "title": "AI와 함께 기획부터 출시, 운영까지! 6주 만에 팀으로 완성하는 웹 프로젝트 [스위프 웹 17기]",
       "source": "Dev-Event",
@@ -509,6 +509,19 @@
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "개인 가능",
+      "deadline": "2027-01-11",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
+      "first_seen": "2026-12-23T18:01:03+09:00"
+    },
+    {
       "id": "https://event-us.kr/awskrug/event/142749",
       "title": "AWS Community Builders Day Korea 2027",
       "source": "Dev-Event",
@@ -520,19 +533,6 @@
       "prize": null,
       "url": "https://event-us.kr/awskrug/event/142749",
       "first_seen": "2026-12-28T18:00:41+09:00"
-    },
-    {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
-      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "개인 가능",
-      "deadline": "2027-01-12",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
-      "first_seen": "2026-12-23T18:01:03+09:00"
     },
     {
       "id": "https://developeracademy.postech.ac.kr/event/foundation-seminar-jan13",
@@ -619,7 +619,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-25",
+      "deadline": "2027-01-24",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
@@ -808,6 +808,32 @@
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "C",
+      "participation": "확인 필요",
+      "deadline": "2026-12-31",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "C",
+      "participation": "팀 필수",
+      "deadline": "2026-12-31",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
       "id": "https://www.codetree.ai/ko/sheep-sheep-sheep",
       "title": "코드트리 양떼 목장 (4주 코테 습관 만들기)",
       "source": "Dev-Event",
@@ -831,19 +857,6 @@
       "location": "온라인",
       "prize": null,
       "url": "https://hack-mas.devfolio.co/",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
-      "title": "창업천재를 찾습니다. 3억원의 주인공이 되세요",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "C",
-      "participation": "팀 필수",
-      "deadline": "2027-01-01",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -1222,19 +1235,6 @@
       "prize": "$100 - $50,000",
       "url": "https://bugcrowd.com/engagements/zendesk",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492",
-      "title": "[BOUNTY] Suggestion #1383 · SPLURT-Station/S.P.L.U.R.T-tg",
-      "source": "GitHub",
-      "kind": "bounty",
-      "grade": "C",
-      "participation": "개인 가능",
-      "deadline": null,
-      "location": "온라인",
-      "prize": null,
-      "url": "https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492",
-      "first_seen": "2026-12-29T00:00:34+09:00"
     },
     {
       "id": "https://bugcrowd.com/engagements/etoro-mbb-og",
