@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:00:44+09:00",
+  "updated_at": "2026-12-30T18:00:37+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -792,19 +792,6 @@
       "location": "온라인",
       "prize": null,
       "url": "https://www.codetree.ai/ko/sheep-sheep-sheep",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://hack-mas.devfolio.co/",
-      "title": "hack-mas",
-      "source": "Devfolio",
-      "kind": "hackathon",
-      "grade": "C",
-      "participation": "팀 필수",
-      "deadline": "2027-01-01",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://hack-mas.devfolio.co/",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
