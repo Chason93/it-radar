@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:00:37+09:00",
+  "updated_at": "2026-12-31T00:01:00+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -67,19 +67,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://aicommunitydays.ai/hackathon/south-korea",
-      "title": "AICD Global Hackathon 2027: App + Agent (한국 예선)",
-      "source": "Dev-Event",
-      "kind": "hackathon",
-      "grade": "A",
-      "participation": "확인 필요",
-      "deadline": "2027-01-06",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://aicommunitydays.ai/hackathon/south-korea",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
       "id": "https://event-us.kr/xbow/event/142541",
       "title": "[웨비나] 공격자의 눈으로 다시 보는 보안 환경",
       "source": "Dev-Event",
@@ -117,19 +104,6 @@
       "prize": null,
       "url": "https://bdai.co.kr/lectures/contest/18/",
       "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://ai-in-finance-investing.devpost.com/",
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "source": "Devpost",
-      "kind": "hackathon",
-      "grade": "A",
-      "participation": "개인 가능",
-      "deadline": "2027-01-10",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "first_seen": "2026-12-29T12:00:19+09:00"
     },
     {
       "id": "https://www.meetup.com/awskrug/events/317922387/",
@@ -288,6 +262,19 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
+      "id": "https://csai-research-winter-26.devpost.com/",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2026-12-31",
+      "location": "온라인",
+      "prize": "$ 1,000",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "first_seen": "2026-12-29T18:00:10+09:00"
+    },
+    {
       "id": "https://partner.skala.co.kr",
       "title": "SK AX 상생아카데미",
       "source": "Dev-Event",
@@ -392,16 +379,16 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
-      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
-      "source": "위비티",
+      "id": "https://aicommunitydays.ai/hackathon/south-korea",
+      "title": "AICD Global Hackathon 2027: App + Agent (한국 예선)",
+      "source": "Dev-Event",
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-08",
-      "location": "확인 필요",
+      "deadline": "2027-01-06",
+      "location": "온라인",
       "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "url": "https://aicommunitydays.ai/hackathon/south-korea",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
@@ -444,6 +431,19 @@
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2027-01-09",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
       "id": "https://event-us.kr/swypim/event/143424",
       "title": "AI와 함께 기획부터 출시, 운영까지! 6주 만에 팀으로 완성하는 웹 프로젝트 [스위프 웹 17기]",
       "source": "Dev-Event",
@@ -470,19 +470,6 @@
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
-      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
-      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
-      "source": "위비티",
-      "kind": "hackathon",
-      "grade": "B",
-      "participation": "개인 가능",
-      "deadline": "2027-01-11",
-      "location": "확인 필요",
-      "prize": null,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
-      "first_seen": "2026-12-23T18:01:03+09:00"
-    },
-    {
       "id": "https://event-us.kr/awskrug/event/142749",
       "title": "AWS Community Builders Day Korea 2027",
       "source": "Dev-Event",
@@ -494,6 +481,19 @@
       "prize": null,
       "url": "https://event-us.kr/awskrug/event/142749",
       "first_seen": "2026-12-28T18:00:41+09:00"
+    },
+    {
+      "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
+      "title": "VIVID RE:PLAY 2.5 AI 영상 창작 공모전",
+      "source": "위비티",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "개인 가능",
+      "deadline": "2027-01-12",
+      "location": "확인 필요",
+      "prize": null,
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
+      "first_seen": "2026-12-23T18:01:03+09:00"
     },
     {
       "id": "https://developeracademy.postech.ac.kr/event/foundation-seminar-jan13",
@@ -580,7 +580,7 @@
       "kind": "hackathon",
       "grade": "B",
       "participation": "확인 필요",
-      "deadline": "2027-01-24",
+      "deadline": "2027-01-25",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
@@ -743,17 +743,17 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://luma.com/upside-seoul",
-      "title": "CoinEasy Seoul Live: Upside Arena Edition",
+      "id": "https://www.codetree.ai/ko/sheep-sheep-sheep",
+      "title": "코드트리 양떼 목장 (4주 코테 습관 만들기)",
       "source": "Dev-Event",
-      "kind": "event",
+      "kind": "hackathon",
       "grade": "C",
-      "participation": "개인 가능",
-      "deadline": "2026-12-30",
-      "location": "서울",
+      "participation": "확인 필요",
+      "deadline": "2026-12-31",
+      "location": "온라인",
       "prize": null,
-      "url": "https://luma.com/upside-seoul",
-      "first_seen": "2026-12-28T18:00:41+09:00"
+      "url": "https://www.codetree.ai/ko/sheep-sheep-sheep",
+      "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
       "id": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
@@ -762,7 +762,7 @@
       "kind": "hackathon",
       "grade": "C",
       "participation": "확인 필요",
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-01",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
@@ -775,23 +775,10 @@
       "kind": "hackathon",
       "grade": "C",
       "participation": "팀 필수",
-      "deadline": "2026-12-31",
+      "deadline": "2027-01-01",
       "location": "확인 필요",
       "prize": null,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112588",
-      "first_seen": "2026-12-21T13:02:51+09:00"
-    },
-    {
-      "id": "https://www.codetree.ai/ko/sheep-sheep-sheep",
-      "title": "코드트리 양떼 목장 (4주 코테 습관 만들기)",
-      "source": "Dev-Event",
-      "kind": "hackathon",
-      "grade": "C",
-      "participation": "확인 필요",
-      "deadline": "2026-12-31",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://www.codetree.ai/ko/sheep-sheep-sheep",
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
