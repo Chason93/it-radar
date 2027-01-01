@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:00:10+09:00",
+  "updated_at": "2027-01-01T18:01:11+09:00",
   "items": [
     {
       "id": "https://aifactory.space/ko/competitions/9332",
@@ -93,19 +93,6 @@
       "first_seen": "2026-12-21T13:02:51+09:00"
     },
     {
-      "id": "https://ai-in-finance-investing.devpost.com/",
-      "title": "AI in Finance: Investing & Financial Decisions",
-      "source": "Devpost",
-      "kind": "hackathon",
-      "grade": "A",
-      "participation": "개인 가능",
-      "deadline": "2027-01-10",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://ai-in-finance-investing.devpost.com/",
-      "first_seen": "2026-12-29T12:00:19+09:00"
-    },
-    {
       "id": "https://www.meetup.com/awskrug/events/317922387/",
       "title": "AWSKRUG 플랫폼엔지니어링 모임 - 제조 Enterprise의 AX와 Agentic Engineering (1월 12일)",
       "source": "Dev-Event",
@@ -195,19 +182,6 @@
       "prize": null,
       "url": "https://cloud9.devpost.com/",
       "first_seen": "2026-12-28T18:00:41+09:00"
-    },
-    {
-      "id": "https://12-days-of-ai.devpost.com/",
-      "title": "12 days of AI",
-      "source": "Devpost",
-      "kind": "hackathon",
-      "grade": "A",
-      "participation": "개인 가능",
-      "deadline": "2027-01-14",
-      "location": "온라인",
-      "prize": null,
-      "url": "https://12-days-of-ai.devpost.com/",
-      "first_seen": "2026-12-26T00:00:19+09:00"
     },
     {
       "id": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
@@ -351,6 +325,19 @@
       "prize": null,
       "url": "https://aicommunitydays.ai/hackathon/south-korea",
       "first_seen": "2026-12-21T13:02:51+09:00"
+    },
+    {
+      "id": "https://thanksgiving-code.devpost.com/",
+      "title": "New years goal hackothon",
+      "source": "Devpost",
+      "kind": "hackathon",
+      "grade": "B",
+      "participation": "확인 필요",
+      "deadline": "2027-01-07",
+      "location": "온라인",
+      "prize": null,
+      "url": "https://thanksgiving-code.devpost.com/",
+      "first_seen": "2027-01-01T18:01:11+09:00"
     },
     {
       "id": "https://event-us.kr/xbow/event/142541",
@@ -665,17 +652,17 @@
       "first_seen": "2026-12-28T18:00:41+09:00"
     },
     {
-      "id": "https://curex-2k27.devfolio.co/",
-      "title": "CUREX 2K27 National-Level Hackathon",
-      "source": "Devfolio",
+      "id": "https://marina-stem-winter-2027.devpost.com/",
+      "title": "Marina Winter STEM Challenge 2027",
+      "source": "Devpost",
       "kind": "hackathon",
       "grade": "B",
-      "participation": "개인 가능",
-      "deadline": "2027-03-28",
+      "participation": "확인 필요",
+      "deadline": "2027-03-20",
       "location": "온라인",
-      "prize": null,
-      "url": "https://curex-2k27.devfolio.co/",
-      "first_seen": "2027-01-01T06:00:19+09:00"
+      "prize": "$ 25",
+      "url": "https://marina-stem-winter-2027.devpost.com/",
+      "first_seen": "2027-01-01T18:01:11+09:00"
     },
     {
       "id": "https://event-us.kr/hacklabrobotics/event/141768",
@@ -788,7 +775,7 @@
       "kind": "hackathon",
       "grade": "C",
       "participation": "팀 필수",
-      "deadline": "2027-01-16",
+      "deadline": "2027-01-21",
       "location": "온라인",
       "prize": null,
       "url": "https://uec-buildfest.devfolio.co/",
